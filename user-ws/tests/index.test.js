@@ -1,11 +1,12 @@
 const WebSocket = require('ws');
 
 const WSS_SERVER_URL = "ws://localhost:8080";
+const WSS_SERVER_URL2= "ws://localhost:8081";
 
 const testCase1 = async () => {
     try {
         const client1 = new WebSocket(WSS_SERVER_URL);
-        const client2 = new WebSocket(WSS_SERVER_URL);
+        const client2 = new WebSocket(WSS_SERVER_URL2);
         await new Promise(resolve => {
             let count = 0;
             client1.on('open', function open() {
